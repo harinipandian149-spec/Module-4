@@ -1,4 +1,4 @@
-<img width="1377" height="461" alt="image" src="https://github.com/user-attachments/assets/ed980a93-b1db-487d-8d9c-2766d4e80d87" /># Exception Handling in Python: Avoiding Index Errors
+# Exception Handling in Python: Avoiding Index Errors
 
 ## 🎯 Aim
 To write a Python program that handles an **IndexError** when trying to access an element beyond the available range of a list.
