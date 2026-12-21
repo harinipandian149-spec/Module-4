@@ -21,7 +21,7 @@ except IndexError:
 ```
 
 ## Output
-<img width="1308" height="475" alt="Screenshot 2026-12-20 193714" src="https://github.com/user-attachments/assets/02a3e794-6a69-4d94-9205-83facc004ee0" />
+<img width="882" height="380" alt="image" src="https://github.com/user-attachments/assets/92687186-4817-442a-9f8d-22d6858328c4" />
 
 
 ## Result
