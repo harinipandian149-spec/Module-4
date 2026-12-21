@@ -11,19 +11,19 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 ```
-dict1 = {"name": "Asha", "age": 20}
-dict2 = {"city": "Chennai", "age": 21}
+dict1 = {'Ten': 10, 'Twenty': 20, 'Thirty': 30}
+dict2 = {'Thirty': 30, 'Fourty': 40, 'Fifty': 50}
 
+def merge(dict1, dict2):
+    res = {**dict1, **dict2}
+    return res
 
-def merge():
-    return {**dict1, **dict2}
-
-
-print(merge())
+dict3 = merge(dict1, dict2)
+print(dict3)
 ```
 
 ## Output
-<img width="1461" height="475" alt="Screenshot 2026-12-20 193204" src="https://github.com/user-attachments/assets/5b2473e3-cd32-47cf-8dc9-21e8ee09cff1" /> 
+<img width="1177" height="167" alt="image" src="https://github.com/user-attachments/assets/12ed902a-b3ab-4b69-b6b2-740f4868656c" /> 
 
 
 ## Result
