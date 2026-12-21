@@ -13,22 +13,15 @@ To write a Python program that counts the number of lines in a text file `story.
 
 ## 🧾 Program
 ```
-count = 0
-
-try:
-    with open("story.txt", "r") as file:
-        for line in file:
-            if not line.startswith("T"):
-                count += 1
-
-    print(count)
-
-except FileNotFoundError:
-    print("Could not find story.txt. Put it in the program's folder.")
+with open("story.txt", "r") as file:
+    for line in file:
+        if line.strip() and not line.lstrip().startswith('T'):
+            count += 1
+print("Sum :", count)
 ```
 
 ## Output
-<img width="1638" height="552" alt="Screenshot 2026-12-20 194229" src="https://github.com/user-attachments/assets/e434d119-beaa-4621-8526-3509ff888de8" />
+<img width="601" height="255" alt="image" src="https://github.com/user-attachments/assets/6e8fdfdb-5ef8-47b9-8371-770a40922032" />
 
 
 ## Result
